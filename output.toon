@@ -1,0 +1,10 @@
+source: "https://news.ycombinator.com"
+platform: hackernews
+timestamp: "2025-12-12T15:25:48.191Z"
+count: 5
+items[5]{title,url,rank,points,comments}:
+  SQLite JSON at Full Index Speed Using Generated Columns,"https://www.dbpro.app/blog/sqlite-json-virtual-columns-indexing",1.,76 points,23 comments
+  4 billion if statements (2023),"https://andreasjhkarlsson.github.io//jekyll/update/2023/12/27/4-billion-if-statements.html",2.,262 points,86 comments
+  "From text to token: How tokenization pipelines work","https://www.paradedb.com/blog/when-tokenization-becomes-token",3.,48 points,3 comments
+  "Fedora: Open-source repository for long-term digital preservation","https://fedorarepository.org/",4.,27 points,17 comments
+  The tiniest yet real telescope I've built,"https://lucassifoni.info/blog/miniscope-tiny-telescope/",5.,172 points,42 comments

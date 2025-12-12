@@ -1,0 +1,26 @@
+{
+  "name": "ai-agent-scraper",
+  "version": "1.0.0",
+  "description": "Web scraper for multi-agent AI system",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "scrape": "node src/index.js",
+    "test": "node src/example.js"
+  },
+  "keywords": [
+    "scraper",
+    "ai",
+    "agent",
+    "fetchfox"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@toon-format/toon": "^2.1.0",
+    "dotenv": "^16.3.1",
+    "fetchfox": "^0.0.40",
+    "playwright": "^1.57.0"
+  }
+}
